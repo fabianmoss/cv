@@ -2156,6 +2156,7 @@
       \strng{editornamehash}{3a909f9272f961e7119e9db4abfe3301}
       \strng{editorfullhash}{d76c181bee82ee485a2de15f63fbda7f}
       \strng{editorfullhashraw}{d76c181bee82ee485a2de15f63fbda7f}
+      \field{extraname}{1}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{extradatescope}{labelyear}
@@ -3484,6 +3485,70 @@
       \verb 10.1093/9780197775097.003.0010
       \endverb
       \annotation{item}{author}{default}{2}{}{0}{me}
+    \endentry
+    \entry{henzel2026}{book}{}{}
+      \name{editor}{4}{}{%
+        {{un=0,uniquepart=base,hash=5f5639f6c818039d1a2442a82aff0033}{%
+           family={Henzel},
+           familyi={H\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c434eb97198036147c7fd5d27dccfd7}{%
+           family={Orsini\bibnamedelima Windholz},
+           familyi={O\bibinitperiod\bibinitdelim W\bibinitperiod},
+           given={Mauro},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ceeb25ba116874e69a0d91df2df39044}{%
+           family={Moss},
+           familyi={M\bibinitperiod},
+           given={Fabian\bibnamedelima C.},
+           giveni={F\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=97b0e527db12fb8971ed5bf72980a35e}{%
+           family={Weiß},
+           familyi={W\bibinitperiod},
+           given={Christof},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Würzburg, Germany}%
+      }
+      \list{publisher}{1}{%
+        {Zenodo}%
+      }
+      \strng{namehash}{ba52ea072dbc39a1a62d1ad9883a432f}
+      \strng{fullhash}{4eb98c2533445617d971632165633038}
+      \strng{fullhashraw}{4eb98c2533445617d971632165633038}
+      \strng{bibnamehash}{4eb98c2533445617d971632165633038}
+      \strng{editorbibnamehash}{4eb98c2533445617d971632165633038}
+      \strng{editornamehash}{ba52ea072dbc39a1a62d1ad9883a432f}
+      \strng{editorfullhash}{4eb98c2533445617d971632165633038}
+      \strng{editorfullhashraw}{4eb98c2533445617d971632165633038}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{month}{9}
+      \field{title}{{Book of Abstracts - ICCCM 2026}}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.5281/zenodo.22305212
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.5281/zenodo.22305212
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5281/zenodo.22305212
+      \endverb
+      \annotation{item}{editor}{default}{3}{}{0}{me}
     \endentry
     \entry{ahrendtMusicologyEuropeanPartnerships2026}{report}{}{}
       \name{author}{20}{ul=2}{%
@@ -11682,6 +11747,7 @@
       \strng{editornamehash}{3a909f9272f961e7119e9db4abfe3301}
       \strng{editorfullhash}{d76c181bee82ee485a2de15f63fbda7f}
       \strng{editorfullhashraw}{d76c181bee82ee485a2de15f63fbda7f}
+      \field{extraname}{1}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{extradatescope}{labelyear}
@@ -13010,6 +13076,70 @@
       \verb 10.1093/9780197775097.003.0010
       \endverb
       \annotation{item}{author}{default}{2}{}{0}{me}
+    \endentry
+    \entry{henzel2026}{book}{}{}
+      \name{editor}{4}{}{%
+        {{un=0,uniquepart=base,hash=5f5639f6c818039d1a2442a82aff0033}{%
+           family={Henzel},
+           familyi={H\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c434eb97198036147c7fd5d27dccfd7}{%
+           family={Orsini\bibnamedelima Windholz},
+           familyi={O\bibinitperiod\bibinitdelim W\bibinitperiod},
+           given={Mauro},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ceeb25ba116874e69a0d91df2df39044}{%
+           family={Moss},
+           familyi={M\bibinitperiod},
+           given={Fabian\bibnamedelima C.},
+           giveni={F\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=97b0e527db12fb8971ed5bf72980a35e}{%
+           family={Weiß},
+           familyi={W\bibinitperiod},
+           given={Christof},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Würzburg, Germany}%
+      }
+      \list{publisher}{1}{%
+        {Zenodo}%
+      }
+      \strng{namehash}{ba52ea072dbc39a1a62d1ad9883a432f}
+      \strng{fullhash}{4eb98c2533445617d971632165633038}
+      \strng{fullhashraw}{4eb98c2533445617d971632165633038}
+      \strng{bibnamehash}{4eb98c2533445617d971632165633038}
+      \strng{editorbibnamehash}{4eb98c2533445617d971632165633038}
+      \strng{editornamehash}{ba52ea072dbc39a1a62d1ad9883a432f}
+      \strng{editorfullhash}{4eb98c2533445617d971632165633038}
+      \strng{editorfullhashraw}{4eb98c2533445617d971632165633038}
+      \field{extraname}{2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{month}{9}
+      \field{title}{{Book of Abstracts - ICCCM 2026}}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.5281/zenodo.22305212
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.5281/zenodo.22305212
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5281/zenodo.22305212
+      \endverb
+      \annotation{item}{editor}{default}{3}{}{0}{me}
     \endentry
     \entry{ahrendtMusicologyEuropeanPartnerships2026}{report}{}{}
       \name{author}{20}{ul=2}{%
